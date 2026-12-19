@@ -1,6 +1,6 @@
 #Yaafa Shop Server
 
-**Korean Dewdrop Server** is the backend service for the Korean Dewdrop e-commerce platform. It provides server-side functionality and API infrastructure using Node.js, Express.js, and MongoDB.
+**Yafaa shop Server** is the backend service for the Korean Dewdrop e-commerce platform. It provides server-side functionality and API infrastructure using Node.js, Express.js, and MongoDB.
 
 The project integrates authentication, cloud-based media management, and cookie handling to support the application's backend operations.
 
